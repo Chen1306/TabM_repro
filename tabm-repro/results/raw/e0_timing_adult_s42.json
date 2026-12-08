@@ -1,0 +1,31 @@
+{
+  "experiment": "e0_timing_adult",
+  "dataset": "adult",
+  "model": "tabm",
+  "seed": 42,
+  "k": 8,
+  "n_blocks": 4,
+  "d_block": 320,
+  "dropout": 0.3865104245869764,
+  "batch_size": 256,
+  "lr": 0.0009176025148173867,
+  "weight_decay": 0.0,
+  "gradient_clipping_norm": 1.0,
+  "patience": 2,
+  "n_epochs": 1,
+  "eval_batch_size": 2048,
+  "n_params": 375920,
+  "best_epoch": 1,
+  "epochs_run": 1,
+  "val_score": 0.8456932289267619,
+  "test_score": 0.85418586081936,
+  "seconds": 5.55818459999864,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4205649661667207,
+      "val_score": 0.8456932289267619,
+      "elapsed": 5.558181799999147
+    }
+  ]
+}

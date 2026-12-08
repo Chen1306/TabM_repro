@@ -1,0 +1,24 @@
+{
+  "experiment": "e5_catboost_california",
+  "dataset": "california",
+  "model": "catboost",
+  "seeds": [
+    42,
+    3407,
+    2026
+  ],
+  "iterations": 2000,
+  "lr": 0.03,
+  "depth": 6,
+  "l2_leaf_reg": 3.0,
+  "patience": 16,
+  "thread_count": 8,
+  "seed": 3407,
+  "n_params": null,
+  "best_epoch": null,
+  "epochs_run": 1799,
+  "val_score": null,
+  "test_score": -0.44264470966009944,
+  "seconds": 3.7035247000167146,
+  "history": []
+}

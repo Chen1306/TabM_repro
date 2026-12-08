@@ -1,0 +1,16 @@
+# E5 扩展（主方法）：TabM k=8 on california（其余超参取自作者 exp/tabm/california/0-evaluation/0.toml）
+experiment = "e5_tabm_california"
+dataset = "california"
+model = "tabm"
+seeds = [42, 3407, 2026]
+k = 8
+n_blocks = 3
+d_block = 400
+dropout = 0.20769705860329654
+batch_size = 256
+lr = 0.000872489003621806
+weight_decay = 0.03777165108799435
+gradient_clipping_norm = 1.0
+patience = 16
+n_epochs = -1
+eval_batch_size = 2048

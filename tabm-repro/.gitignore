@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments and tools
+.venv/
+.venv_check/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Data and archives (not committed)
+data/
+*.tar
+*.zip
+
+# Editors
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example

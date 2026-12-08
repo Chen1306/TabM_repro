@@ -1,0 +1,16 @@
+# 测速：完整 adult、作者配置、仅 1 轮，用于估算正式实验耗时
+experiment = "e0_timing_adult"
+dataset = "adult"
+model = "tabm"
+seed = 42
+k = 8
+n_blocks = 4
+d_block = 320
+dropout = 0.3865104245869764
+batch_size = 256
+lr = 0.0009176025148173867
+weight_decay = 0.0
+gradient_clipping_norm = 1.0
+patience = 2
+n_epochs = 1
+eval_batch_size = 2048

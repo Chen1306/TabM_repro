@@ -1,0 +1,11 @@
+# E5 第二基线：CatBoost on california（同 adult 的参数与早停规则）
+experiment = "e5_catboost_california"
+dataset = "california"
+model = "catboost"
+seeds = [42, 3407, 2026]
+iterations = 2000
+lr = 0.03
+depth = 6
+l2_leaf_reg = 3.0
+patience = 16
+thread_count = 8

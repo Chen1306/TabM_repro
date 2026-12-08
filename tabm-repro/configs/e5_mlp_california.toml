@@ -1,0 +1,16 @@
+# E5 扩展（对照）：普通 MLP on california（超参取自作者 exp/mlp/california/0-evaluation/0.toml）
+experiment = "e5_mlp_california"
+dataset = "california"
+model = "mlp"
+seeds = [42, 3407, 2026]
+k = 1
+n_blocks = 2
+d_block = 208
+dropout = 0.17186995074626696
+batch_size = 256
+lr = 0.0005635553682721966
+weight_decay = 0.028758690586743314
+gradient_clipping_norm = 1.0
+patience = 16
+n_epochs = -1
+eval_batch_size = 2048

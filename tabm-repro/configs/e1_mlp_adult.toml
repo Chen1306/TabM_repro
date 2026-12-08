@@ -1,0 +1,16 @@
+# E1 基线：普通 MLP on adult（超参取自作者 exp/mlp/adult/0-evaluation/0.toml）
+experiment = "e1_mlp_adult"
+dataset = "adult"
+model = "mlp"
+seeds = [42, 3407, 2026]
+k = 1
+n_blocks = 4
+d_block = 400
+dropout = 0.23115082929957356
+batch_size = 256
+lr = 0.00010632258766605092
+weight_decay = 0.07951092079903721
+gradient_clipping_norm = 1.0
+patience = 16
+n_epochs = -1
+eval_batch_size = 2048

@@ -1,0 +1,16 @@
+# E3 k 消融：k=32 on adult（与原文默认配置一致，其余超参同 e2）
+experiment = "e3_tabm_adult_k32"
+dataset = "adult"
+model = "tabm"
+seeds = [42, 3407, 2026]
+k = 32
+n_blocks = 4
+d_block = 320
+dropout = 0.3865104245869764
+batch_size = 256
+lr = 0.0009176025148173867
+weight_decay = 0.0
+gradient_clipping_norm = 1.0
+patience = 16
+n_epochs = -1
+eval_batch_size = 2048

@@ -1,0 +1,7 @@
+# 仅发布 tabm-repro/ 与 docs/ 下的 txt 文件（白名单模式）
+*
+!.gitignore
+!tabm-repro/
+!tabm-repro/**
+!docs/
+!docs/*.txt

@@ -1,0 +1,11 @@
+# E1 第二基线：CatBoost on adult（仓库无作者调优配置，使用统一默认参数 + 同早停规则）
+experiment = "e1_catboost_adult"
+dataset = "adult"
+model = "catboost"
+seeds = [42, 3407, 2026]
+iterations = 2000
+lr = 0.03
+depth = 6
+l2_leaf_reg = 3.0
+patience = 16
+thread_count = 8

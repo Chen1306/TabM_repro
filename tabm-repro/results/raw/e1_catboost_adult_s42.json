@@ -1,0 +1,24 @@
+{
+  "experiment": "e1_catboost_adult",
+  "dataset": "adult",
+  "model": "catboost",
+  "seeds": [
+    42,
+    3407,
+    2026
+  ],
+  "iterations": 2000,
+  "lr": 0.03,
+  "depth": 6,
+  "l2_leaf_reg": 3.0,
+  "patience": 16,
+  "thread_count": 8,
+  "seed": 42,
+  "n_params": null,
+  "best_epoch": null,
+  "epochs_run": 62,
+  "val_score": null,
+  "test_score": 0.8576868742706222,
+  "seconds": 0.5831362000026274,
+  "history": []
+}
